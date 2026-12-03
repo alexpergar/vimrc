@@ -18,8 +18,7 @@ set belloff=all
 set history=1000
 
 " ---- UI ---------------------------------------------------------------------
-set number relativenumber         " absolute number on current line, relative elsewhere
-set cursorline
+set number
 set scrolloff=8                   " keep 8 lines of context around the cursor
 set sidescrolloff=8
 set laststatus=2                  " always show the status line
@@ -191,9 +190,6 @@ augroup vimrc_autocmds
 
   " Don't auto-continue comments when pressing o/O
   autocmd FileType * setlocal formatoptions-=o
-
-  " Spell-check prose
-  autocmd FileType markdown,text,gitcommit setlocal spell spelllang=en_us
 
   " Rebalance splits when the terminal is resized
   autocmd VimResized * wincmd =
